@@ -63,6 +63,7 @@ const highlightedProjects = computed<ProjectViewModel[]>(() => {
           type: 'image',
           src: item.media.src,
           alt: altText,
+          fit: 'fit' in item.media && item.media.fit === 'contain' ? 'contain' : 'cover',
           width:
             'width' in item.media && typeof item.media.width === 'number'
               ? item.media.width
@@ -102,6 +103,8 @@ const highlightedProjects = computed<ProjectViewModel[]>(() => {
         order: item.order,
         links: item.links,
         media,
+        teamLogo: 'teamLogo' in item ? item.teamLogo : undefined,
+        teamPortfolioLabel: sectionCopy.value.teamPortfolio,
       }
     })
 })

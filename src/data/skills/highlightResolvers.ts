@@ -121,7 +121,7 @@ function resolveProjectMedia(project: RawProject, locale: Locale): HighlightMedi
         alt: pick(media.alt, locale),
         width: media.width,
         height: media.height,
-        fit: 'cover',
+        fit: media.fit ?? 'cover',
       }
     }
   }
