@@ -347,9 +347,95 @@
           "description": "Estruturei nossa organização no GitHub e o portfólio da equipe para conectar repositórios, pessoas e os pontos de acesso ao projeto."
         }
       }
+    },
+    {
+      "id": "sudo-nova",
+      "name": "Sudo Nova",
+      "links": {
+        "github": "https://github.com/sudo-nova-nsac26",
+        "portfolio": "https://sudonova.surfacesignal.earth/"
+      },
+      "content": {
+        "en": {
+          "title": "Built with Sudo Nova",
+          "description": "Team portfolio and repositories for our NASA Space Apps Challenge 2026 collaboration."
+        },
+        "pt-BR": {
+          "title": "Desenvolvido com a Sudo Nova",
+          "description": "Portfólio e repositórios da equipe da nossa colaboração no NASA Space Apps Challenge 2026."
+        }
+      }
     }
   ],
   "projects": [
+    {
+      "id": "surfacesignal",
+      "categories": [
+        "data",
+        "software"
+      ],
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "NISAR",
+        "Geospatial",
+        "TypeScript",
+        "Next.js"
+      ],
+      "featured": true,
+      "highlight": true,
+      "order": 1,
+      "links": {
+        "repository": "https://github.com/sudo-nova-nsac26/surface_signal",
+        "website": "https://surfacesignal.earth/",
+        "teamPortfolio": "https://sudonova.surfacesignal.earth/"
+      },
+      "organizationId": "sudo-nova",
+      "teamLogo": "/assets/images/sudo-nova-logo.jpeg",
+      "media": {
+        "type": "image",
+        "src": "/assets/images/surfacesignal-logo.webp",
+        "width": 720,
+        "height": 543,
+        "fit": "contain",
+        "alt": {
+          "en": "Official SurfaceSignal project logo",
+          "pt-BR": "Logo oficial do projeto SurfaceSignal"
+        }
+      },
+      "content": {
+        "en": {
+          "title": "SurfaceSignal",
+          "subtitle": "Making Earth's changes understandable.",
+          "context": "NASA Space Apps Challenge · Sudo Nova · 2026",
+          "badge": "Global Nominee · 2026",
+          "description": "An interactive Earth observation platform exploring surface changes in Brazil’s Taquari Valley through NASA–ISRO NISAR radar and environmental context.",
+          "problem": "Make satellite radar observations accessible and scientifically interpretable without presenting candidate changes as confirmed flooding.",
+          "contribution": "Co-developed SurfaceSignal with Sudo Nova, contributing to the Python data pipeline and backend. The team processed 19 NISAR acquisitions (approximately 131 GB) into 17 historical radar comparisons.",
+          "detailContext": "Global Nominee at NASA Space Apps Challenge 2026, Dancing with the SARs. Exploratory radar changes are not independently confirmed floods or emergency warnings.",
+          "diagram": [
+            "NISAR L2 GCOV",
+            "Geospatial processing",
+            "Interactive exploration"
+          ]
+        },
+        "pt-BR": {
+          "title": "SurfaceSignal",
+          "subtitle": "Tornando as mudanças da Terra compreensíveis.",
+          "context": "NASA Space Apps Challenge · Sudo Nova · 2026",
+          "badge": "Global Nominee · 2026",
+          "description": "Plataforma interativa de observação da Terra que explora mudanças superficiais no Vale do Taquari com radar NISAR da NASA–ISRO e contexto ambiental.",
+          "problem": "Tornar observações de radar de satélite acessíveis e cientificamente interpretáveis, sem apresentar mudanças candidatas como inundações confirmadas.",
+          "contribution": "Desenvolvi o SurfaceSignal em colaboração com a Sudo Nova, contribuindo com o pipeline de dados em Python e o backend. A equipe processou 19 aquisições NISAR (aproximadamente 131 GB) em 17 comparações históricas de radar.",
+          "detailContext": "Global Nominee do NASA Space Apps Challenge 2026, desafio Dancing with the SARs. Mudanças exploratórias de radar não são inundações confirmadas de forma independente nem alertas de emergência.",
+          "diagram": [
+            "NISAR L2 GCOV",
+            "Processamento geoespacial",
+            "Exploração interativa"
+          ]
+        }
+      }
+    },
     {
       "id": "crongoal",
       "categories": [
@@ -366,7 +452,7 @@
       ],
       "featured": true,
       "highlight": true,
-      "order": 1,
+      "order": 2,
       "links": {
         "repository": "https://github.com/matbdev/dai-crongoal-backend"
       },
@@ -425,9 +511,9 @@
         "NASA Earthdata",
         "Geospatial"
       ],
-      "featured": true,
-      "highlight": true,
-      "order": 2,
+      "featured": false,
+      "highlight": false,
+      "order": 7,
       "links": {
         "repository": "https://github.com/matbdev/nasa-space-apps-airmood"
       },
