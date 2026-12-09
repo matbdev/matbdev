@@ -435,18 +435,26 @@ variants:
 awards:
   data:
     en:
+      - label: "Global Nominee — NASA Space Apps Challenge (2026)"
+        text: "Sudo Nova — SurfaceSignal, a NISAR radar platform for exploring environmental changes in the Taquari Valley."
       - label: Global Nominee — NASA Space Apps Challenge (2025)
         text: Winner of the local stage (Lajeado) and global nominee for the AirMood project (satellite data
           processing for public health).
     pt-BR:
+      - label: "Global Nominee — NASA Space Apps Challenge (2026)"
+        text: "Sudo Nova — SurfaceSignal, plataforma de radar NISAR para explorar mudanças ambientais no Vale do Taquari."
       - label: Global Nominee — NASA Space Apps Challenge (2025)
         text: Vencedor da etapa local (Lajeado) e indicado global pelo projeto AirMood (processamento de
           dados de satélite para saúde pública).
   software:
     en:
+      - label: "Global Nominee — NASA Space Apps Challenge (2026)"
+        text: "Sudo Nova — SurfaceSignal, a NISAR radar platform for exploring environmental changes in the Taquari Valley."
       - label: Global Nominee — NASA Space Apps Challenge (2025)
         text: Winner of the local stage (Lajeado) and global nominee for the AirMood project, which I developed end-to-end while leading the team.
     pt-BR:
+      - label: "Global Nominee — NASA Space Apps Challenge (2026)"
+        text: "Sudo Nova — SurfaceSignal, plataforma de radar NISAR para explorar mudanças ambientais no Vale do Taquari."
       - label: Global Nominee — NASA Space Apps Challenge (2025)
         text: Vencedor da etapa local (Lajeado) e indicado global pelo projeto AirMood, desenvolvido e liderado integralmente por mim.
 
