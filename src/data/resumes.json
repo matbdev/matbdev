@@ -193,6 +193,19 @@
       ],
       "projects": [
         {
+          "id": "surfacesignal",
+          "content": {
+            "en": {
+              "name": "SurfaceSignal — NASA Space Apps Challenge 2026 (Global Nominee)",
+              "description": "Co-developed a Python geospatial pipeline with Sudo Nova to analyze NISAR radar data. The team processed 19 acquisitions (approximately 131 GB) into 17 historical comparisons of surface changes in the Taquari Valley."
+            },
+            "pt-BR": {
+              "name": "SurfaceSignal — NASA Space Apps Challenge 2026 (Global Nominee)",
+              "description": "Desenvolvi em colaboração com a Sudo Nova um pipeline geoespacial em Python para analisar dados de radar NISAR. A equipe processou 19 aquisições (cerca de 131 GB) em 17 comparações históricas de mudanças superficiais no Vale do Taquari."
+            }
+          }
+        },
+        {
           "id": "waterscript",
           "content": {
             "en": {
@@ -392,6 +405,19 @@
         }
       ],
       "projects": [
+        {
+          "id": "surfacesignal",
+          "content": {
+            "en": {
+              "name": "SurfaceSignal — NASA Space Apps Challenge 2026 (Global Nominee)",
+              "description": "Co-developed the Python backend and geospatial processing pipeline for an interactive NISAR radar platform, with FastAPI and a TypeScript/Next.js frontend for exploring historical surface changes."
+            },
+            "pt-BR": {
+              "name": "SurfaceSignal — NASA Space Apps Challenge 2026 (Global Nominee)",
+              "description": "Desenvolvi em colaboração o backend Python e o pipeline geoespacial de uma plataforma interativa de radar NISAR, com FastAPI e frontend TypeScript/Next.js para explorar mudanças superficiais históricas."
+            }
+          }
+        },
         {
           "id": "crongoal",
           "content": {
