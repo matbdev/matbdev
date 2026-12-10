@@ -65,6 +65,10 @@ const websiteLabel = computed(() => (isPt.value ? 'Site ao vivo' : 'Live site'))
         :src="resolvedImage"
         :alt="project.media.alt"
         class="project-card__image"
+        :style="{
+          objectFit: project.media.fit ?? 'cover',
+          objectPosition: project.media.fit === 'contain' ? 'center' : 'top',
+        }"
         loading="lazy"
       />
 

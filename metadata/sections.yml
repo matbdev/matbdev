@@ -33,12 +33,14 @@ sections:
           and improve.
         viewAll: View all on GitHub
         githubUrl: https://github.com/matbdev
+        teamPortfolio: Sudo Nova team portfolio
       pt-BR:
         title: Projetos em destaque
         introduction: Problemas diferentes. A mesma curiosidade para entender, construir
           e melhorar.
         viewAll: Ver todos no GitHub
         githubUrl: https://github.com/matbdev
+        teamPortfolio: Portfólio da equipe Sudo Nova
   skills:
     content:
       en:

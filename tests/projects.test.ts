@@ -14,7 +14,9 @@ describe('Projects Data Module & Highlights', () => {
 
     const ids = highlighted.map((p) => p.id)
     assert.ok(ids.includes('crongoal'))
-    assert.ok(ids.includes('airmood'))
+    assert.ok(ids.includes('surfacesignal'))
+    assert.ok(!ids.includes('airmood'))
+    assert.equal(highlighted.sort((a, b) => a.order - b.order)[0]?.id, 'surfacesignal')
     assert.ok(ids.includes('waterscript'))
   })
 

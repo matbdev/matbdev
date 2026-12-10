@@ -80,6 +80,12 @@ export function renderProfileReadme(data: ProfileReadmeData, locale: ProfileRead
       project.technologies.map(inline).join(' · '),
       '',
     )
+    if ('teamPortfolio' in project.links && project.links.teamPortfolio) {
+      lines.push(
+        link(data.sections.projects.content[locale].teamPortfolio, project.links.teamPortfolio),
+        '',
+      )
+    }
   }
 
   lines.push(`## ${inline(copy.toolsHeading)}`, '', inline(content.skillsNote), '')

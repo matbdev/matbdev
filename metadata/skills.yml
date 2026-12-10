@@ -94,7 +94,7 @@ skills:
               metrics: dict[str, float]
       highlights:
         - kind: project
-          id: airmood
+          id: surfacesignal
         - kind: project
           id: waterscript
         - kind: experience
@@ -103,10 +103,10 @@ skills:
       content:
         en:
           usage: My main language — production data pipelines, a Flask service at work and
-            the AirMood assistant.
+            the SurfaceSignal geospatial pipeline.
         pt-BR:
           usage: Minha linguagem principal — pipelines de dados em produção, um serviço Flask
-            no trabalho e o assistente AirMood.
+            no trabalho e o pipeline geoespacial do SurfaceSignal.
 
     - id: pyspark
       name: PySpark
@@ -682,17 +682,17 @@ skills:
           gdf.to_parquet("silver_basins.parquet")
       highlights:
         - kind: project
-          id: waterscript
+          id: surfacesignal
         - kind: project
-          id: airmood
+          id: waterscript
       content:
         en:
-          usage: Satellite imagery and climate data turned into features for water-quality
-            models.
+          usage: Satellite radar and environmental context for SurfaceSignal, plus satellite
+            imagery and climate data for water-quality models.
         pt-BR:
           name: Modelagem geoespacial
-          usage: Imagens de satélite e dados climáticos transformados em atributos para modelos
-            de qualidade da água.
+          usage: Radar de satélite e contexto ambiental para o SurfaceSignal, além de imagens
+            de satélite e dados climáticos para modelos de qualidade da água.
 
   ui:
     content:

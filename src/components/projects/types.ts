@@ -4,6 +4,7 @@ export interface ProjectMediaImage {
   alt: string
   width?: number
   height?: number
+  fit?: 'cover' | 'contain'
 }
 
 export interface ProjectMediaConcept {
@@ -17,6 +18,7 @@ export type ProjectMedia = ProjectMediaImage | ProjectMediaConcept
 export interface ProjectLinks {
   repository?: string
   website?: string
+  teamPortfolio?: string
 }
 
 export interface ProjectViewModel {
@@ -36,4 +38,6 @@ export interface ProjectViewModel {
   order: number
   links: ProjectLinks
   media: ProjectMedia
+  teamLogo?: string
+  teamPortfolioLabel: string
 }

@@ -32,6 +32,18 @@ Worked with notebooks, Bronze/Silver data layers, analysis and Git. Explored Pro
 
 ## Selected projects
 
+### [SurfaceSignal](https://github.com/sudo-nova-nsac26/surface_signal)
+
+Global Nominee · 2026
+
+An interactive Earth observation platform exploring surface changes in Brazil’s Taquari Valley through NASA–ISRO NISAR radar and environmental context.
+
+Co-developed SurfaceSignal with Sudo Nova, contributing to the Python data pipeline and backend. The team processed 19 NISAR acquisitions (approximately 131 GB) into 17 historical radar comparisons.
+
+Python · FastAPI · NISAR · Geospatial · TypeScript · Next.js
+
+[Sudo Nova team portfolio](https://sudonova.surfacesignal.earth/)
+
 ### [CronGoal](https://github.com/matbdev/dai-crongoal-backend)
 
 Backend engineering
@@ -41,16 +53,6 @@ A productivity API with authentication, authorization and a layered TypeScript b
 Implemented an Express API with PostgreSQL/Prisma, JWT and Google OAuth2, Zod validation, role-based access and security middleware.
 
 TypeScript · Node.js · Express · PostgreSQL · Prisma · JWT/OAuth2
-
-### [AirMood](https://github.com/matbdev/nasa-space-apps-airmood)
-
-Local winner · Global Nominee
-
-A voice-enabled assistant connecting air quality, weather and satellite data to everyday decisions.
-
-Developed the application end to end and led Tropa do Booleano. Integrated NASA Earthdata/TEMPO and weather data in a Python application with a voice interface.
-
-Python · Streamlit · NASA Earthdata · Geospatial
 
 ### [WaterScript](https://github.com/matbdev/waterscript-ey-data-science-challenge)
 

@@ -79,7 +79,14 @@ export interface RawProject {
   organizationId?: string
   links: { repository?: string; website?: string }
   media:
-    | { type: 'image'; src: string; width: number; height: number; alt: Localized<string> }
+    | {
+        type: 'image'
+        src: string
+        width: number
+        height: number
+        alt: Localized<string>
+        fit?: 'cover' | 'contain'
+      }
     | { type: 'concept'; variant: string; label: Localized<string> }
   content: Localized<RawProjectContent>
 }

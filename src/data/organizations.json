@@ -17,6 +17,24 @@
           "description": "Estruturei nossa organização no GitHub e o portfólio da equipe para conectar repositórios, pessoas e os pontos de acesso ao projeto."
         }
       }
+    },
+    {
+      "id": "sudo-nova",
+      "name": "Sudo Nova",
+      "links": {
+        "github": "https://github.com/sudo-nova-nsac26",
+        "portfolio": "https://sudonova.surfacesignal.earth/"
+      },
+      "content": {
+        "en": {
+          "title": "Built with Sudo Nova",
+          "description": "Team portfolio and repositories for our NASA Space Apps Challenge 2026 collaboration."
+        },
+        "pt-BR": {
+          "title": "Desenvolvido com a Sudo Nova",
+          "description": "Portfólio e repositórios da equipe da nossa colaboração no NASA Space Apps Challenge 2026."
+        }
+      }
     }
   ]
 }

@@ -51,6 +51,7 @@ const conceptLabel = computed(() => {
 
 const repoLabel = computed(() => (isPt.value ? 'Ver no GitHub' : 'View on GitHub'))
 const websiteLabel = computed(() => (isPt.value ? 'Acessar aplicação' : 'Open live site'))
+const teamLogo = computed(() => resolveImageAsset(props.project?.teamLogo))
 const closeLabel = computed(() => (isPt.value ? 'Fechar' : 'Close'))
 </script>
 
@@ -117,6 +118,10 @@ const closeLabel = computed(() => (isPt.value ? 'Fechar' : 'Close'))
                 :src="resolvedImage"
                 :alt="project.media.alt"
                 class="project-modal__image"
+                :style="{
+                  objectFit: project.media.fit ?? 'cover',
+                  objectPosition: project.media.fit === 'contain' ? 'center' : 'top',
+                }"
                 loading="lazy"
               />
 
@@ -272,6 +277,20 @@ const closeLabel = computed(() => (isPt.value ? 'Fechar' : 'Close'))
               >
                 <ExternalLink class="project-modal__btn-icon" aria-hidden="true" />
                 <span>{{ websiteLabel }}</span>
+                <ArrowUpRight class="project-modal__btn-arrow" aria-hidden="true" />
+              </a>
+
+              <a
+                v-if="project.links.teamPortfolio"
+                :href="project.links.teamPortfolio"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-modal__btn project-modal__btn--secondary"
+                @pointermove="onSpotMove"
+              >
+                <img v-if="teamLogo" :src="teamLogo" alt="" class="project-modal__btn-icon" />
+                <ExternalLink v-else class="project-modal__btn-icon" aria-hidden="true" />
+                <span>{{ project.teamPortfolioLabel }}</span>
                 <ArrowUpRight class="project-modal__btn-arrow" aria-hidden="true" />
               </a>
             </div>
