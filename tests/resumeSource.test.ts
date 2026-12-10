@@ -23,6 +23,14 @@ test('all four résumé variants take their skills, projects and recognition fro
         document.projects.map((project) => project.id),
         variant.projects.map((project: { id: string }) => project.id),
       )
+      const featured = document.projects[0]
+      assert.equal(featured?.id, 'surfacesignal')
+      assert.match(featured?.name ?? '', /Global Nominee/u)
+      assert.equal(
+        featured?.repositoryUrl,
+        'https://github.com/sudo-nova-nsac26/surface_signal',
+      )
+      assert.match(resumeToMarkdown(document, resolveResumeUI(locale)), /SurfaceSignal/u)
       assert.deepEqual(document.awards, yaml.awards[discipline][locale])
       assert.equal(document.pdfUrl, source.src)
       assert.match(resumeToMarkdown(document, resolveResumeUI(locale)), /Global Nominee/u)
